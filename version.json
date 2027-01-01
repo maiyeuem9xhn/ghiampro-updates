@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "2.5.0",
+  "versionCode": 34,
+  "versionName": "2.6.0",
   "apkUrl": "https://github.com/maiyeuem9xhn/ghiampro-updates/releases/latest/download/GhiAmPro-Official.apk",
-  "changelog": "- Nâng cấp bảo mật bản quyền nâng cao\n- Hỗ trợ đồng bộ trạng thái thiết bị trực tuyến"
+  "changelog": "- Thêm nút Tự kiểm tra Micro & Quyền trong 3 giây cho người mới cài (đo sóng âm trực tiếp và báo chính xác mục còn thiếu)\n- Tối ưu giao diện màn hình Cấp quyền gọn gàng, dễ thao tác hơn"
 }
