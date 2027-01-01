@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "2.4.0",
+  "versionCode": 33,
+  "versionName": "2.5.0",
   "apkUrl": "https://github.com/maiyeuem9xhn/ghiampro-updates/releases/latest/download/GhiAmPro-Official.apk",
-  "changelog": "- Kích hoạt bản quyền 1 chạm (Gửi Mã Máy trực tiếp qua Zalo & Tự động dán Key từ Clipboard)\n- Thêm nút tua nhanh -10s / +10s trên trình phát ghi âm"
+  "changelog": "- Nâng cấp bảo mật bản quyền nâng cao\n- Hỗ trợ đồng bộ trạng thái thiết bị trực tuyến"
 }
